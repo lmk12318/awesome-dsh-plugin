@@ -1,0 +1,7 @@
+url: https://github.com/lmk12318/dsh-llm-wiki
+name: lmk12318/dsh-llm-wiki
+category: memory
+description:
+  en: 'Plain-Markdown memory palace: captures each session turn, compiles drawers into knowledge pages asynchronously, recalls relevant memories before each new user input, and maintains a user profile in a shared user palace.'
+  zh: '纯 Markdown 的记忆宫殿：自动捕获每轮原文，异步编译成知识页，每条新用户输入首步自动召回，并在用户宫动态维护用户画像。'
+icon: https://raw.githubusercontent.com/lmk12318/dsh-llm-wiki/main/assets/icon-180.png
